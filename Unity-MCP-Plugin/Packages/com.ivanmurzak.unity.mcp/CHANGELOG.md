@@ -8,6 +8,10 @@
   no scripts) and when the reload comes before Package Manager has finished. The answer says what is really installed (DEV-1078).
   Only removing this plugin itself stays unanswered.
 - `script-update-or-create` answers when the script's content did not change, so nothing compiles.
+- **Script tools stay inside the project**: `script-read`, `script-update-or-create` and `script-delete`
+  refuse absolute or `..`-traversing paths and anything outside `Assets/` or `Packages/`, matching
+  Skills/Create and the RQL asset API. Before, they would read, overwrite or delete any `.cs` file the
+  editor process could reach.
 
 ## [2.3.0] - 2026-12-27
 
