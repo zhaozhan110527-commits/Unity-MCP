@@ -9,6 +9,11 @@ The CLI is released with the plugin, at the same version. A version without a se
 
 ## [Unreleased]
 
+### Fixed
+
+- Unity Hub and the CLI itself, when they name a project, are no longer mistaken for a running editor;
+  a genuine editor installed under a path containing ` -`, or launched as `UNITY.EXE`, is still found.
+
 ## [2.3.0] - 2026-12-27
 
 ### Fixed — a tool call may take longer than 5 minutes
